@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_700
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable map
+drawable rosa_dos_ventos
+id barraSuperior
+id btnConsultarEndereco
+id btnMinhaLocalizacao
+id editTextDescricao
+id editTextTitulo
+id imageViewBussola
+id map
+id spinnerCategoriaCadastro
+id spinnerFiltro
+id textViewDetalheCategoria
+id textViewDetalheCoordenadas
+id textViewDetalheDescricao
+id textViewDetalheEndereco
+id textViewDetalheTitulo
+id textViewGrauDirecao
+layout activity_main
+layout dialog_cadastro
+layout dialog_detalhes
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
